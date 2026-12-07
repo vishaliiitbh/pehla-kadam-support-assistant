@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-07T19:59:54+05:30",
+  "messages_processed": 200,
+  "drafts_generated": 10,
+  "intent_counts": {
+    "payment_failed": 19,
+    "refund_request": 26,
+    "certificate_not_received": 24,
+    "login_issue": 25,
+    "course_access": 16,
+    "price_question": 34,
+    "job_guarantee_question": 23,
+    "stop_messages": 33
+  },
+  "classification_sources": {
+    "huggingface": 0,
+    "rule_fallback": 200,
+    "similarity_fallback": 0
+  },
+  "reply_sources": {
+    "huggingface": 0,
+    "template_fallback": 10
+  },
+  "model": "Qwen/Qwen2.5-7B-Instruct-1M",
+  "api_requests": 0,
+  "input_tokens_reported": 0,
+  "output_tokens_reported": 0,
+  "cost_note": "Token usage is reported only when the provider returns usage. Check Hugging Face billing for actual USD cost; do not assume API calls are free."
+}

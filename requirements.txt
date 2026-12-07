@@ -1,0 +1,2 @@
+# Runtime uses Python standard library only.
+# Optional test runner: pip install pytest
